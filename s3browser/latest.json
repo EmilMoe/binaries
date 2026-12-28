@@ -1,23 +1,23 @@
 {
-  "version": "0.7.1",
-  "notes": "- Send feedback from the app: Help menu sheet, filed as GitHub issues via the landing page",
-  "pub_date": "2026-11-01T16:44:39Z",
+  "version": "0.7.2",
+  "notes": "- Protect files during moves, sync, downloads and undo\n- Replace MinIO with RustFS as the default connection preset and on the landing page",
+  "pub_date": "2026-12-28T11:42:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWjJYWUNIVFVDRzFTemFRUVRBOFdCZVdFRURhRlBHclNpU01aSnAwWmJIMDBkVFRBVlNiNFI0S3lPQ21SVFNDWWgyQzVpdHgrb1pvRzk4VEU0SVF1cXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTUxNDAwCWZpbGU6TmltYm8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4xCjV1NlFhWkJ0bkkxTVBZNXM2Tko1T3pQeXU5aGlBSlJ0Nm1IUzNLNnpSemZoSVo2Z3VTb3owVWRwVzQ5a2c2dlcwejlkZVlZQ0lDZ3RzZzhkMVFSOUJnPT0K",
-      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.1/Nimbo.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWno1aDMyZ2JIOUc2dityaEpqaC95OEVycko1ZmJDMDQ1L0pTT0JLYVUyVkZFT3BFZnB6SHVKSVNtRktkdjQxT1FjS3laZSt0WUl2OERvS1F6L3pMeEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU4MDU0CWZpbGU6TmltYm8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4yCjI2aS9hUVd2eXUvQUN3emd2TWJVWWk2WmEyMXNLaDcrRm0rajRZT3FxeFRyNFgzZjQzeHBQU0dUMG1Mb09qckxFQ3JpeDBTcDFJSEZ1VGhZdFNIdUNnPT0K",
+      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.2/Nimbo.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWjJYWUNIVFVDRzFTemFRUVRBOFdCZVdFRURhRlBHclNpU01aSnAwWmJIMDBkVFRBVlNiNFI0S3lPQ21SVFNDWWgyQzVpdHgrb1pvRzk4VEU0SVF1cXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTUxNDAwCWZpbGU6TmltYm8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4xCjV1NlFhWkJ0bkkxTVBZNXM2Tko1T3pQeXU5aGlBSlJ0Nm1IUzNLNnpSemZoSVo2Z3VTb3owVWRwVzQ5a2c2dlcwejlkZVlZQ0lDZ3RzZzhkMVFSOUJnPT0K",
-      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.1/Nimbo.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWno1aDMyZ2JIOUc2dityaEpqaC95OEVycko1ZmJDMDQ1L0pTT0JLYVUyVkZFT3BFZnB6SHVKSVNtRktkdjQxT1FjS3laZSt0WUl2OERvS1F6L3pMeEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU4MDU0CWZpbGU6TmltYm8uYXBwLnRhci5negl2ZXJzaW9uOjAuNy4yCjI2aS9hUVd2eXUvQUN3emd2TWJVWWk2WmEyMXNLaDcrRm0rajRZT3FxeFRyNFgzZjQzeHBQU0dUMG1Mb09qckxFQ3JpeDBTcDFJSEZ1VGhZdFNIdUNnPT0K",
+      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.2/Nimbo.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWngwemc0SUFjTEhRQzh4aldPMmlMZit2bFhmUHZBT0hRS1BsNWt6VHdyQ3FUMmJOSnRxVDJoNzcvNjF2Nkxvc3NDMTBhbWw2T0EyMERGV2dYNGV6dVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTUxMDUyCWZpbGU6TmltYm9fMC43LjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNy4xClVyYmhQMDVaejdNd3AwTGVHU3kvcGhxajhMTDhuZ2MwdE5TMXlNZ2JqRmx5R2pMNi9ETHRISWhXdHp1M3piVmxiQk4xYmZtUWxsSjFMd2d2SHBCc0F3PT0K",
-      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.1/Nimbo.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWnpWMjYrRnhwaDJIWDlRS0MwWkhJelpCWUx1QXVBNTdTcXpoOFdnN1ZKR3lobnJMYkY0dmRCRHVHVjhYSXhmdVVYRERSZjJzWHM0bDR2MUp4NGlpSEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU3NDQzCWZpbGU6TmltYm9fMC43LjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuNy4yClo2eHhBZ1ZTYzVRVlRUQ2ViQmYzWFZlenVydi8wZlJmUW5zVld1VjdSbE9Yam5jYlR5aWVKNUR5K3o2cWhrMW1jTXZXNmN3bHdJeUxpQUhYRmViSEFBPT0K",
+      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.2/Nimbo.msi"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWjd5ZFZwRFBVc2kwQysrN05pWlplQWFKMmNIVVpuSmVhNXVFaWtWM0RITVBBSGlMK3NIVnhKT1c0TEpTMjZVOEF0VW5aS1dIRWVSeFdJRVZlN0w0U3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTUwOTU0CWZpbGU6TmltYm9fMC43LjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjcuMQpCVlRVcU8yOE5ZRWhBNWFaaE80eG5qQzA4S0pwZCtPUEFlRXk2dE1wQU1OS1VXdWl5aW5TSUR5RmM2RWxva1ZwRmdLOGkzRXZ5NUw0dEo3ZVkxZ29DUT09Cg==",
-      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.1/Nimbo.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXhub1o0dmFyWjRSUjFHYnNCcGlhMGRaVVFlejdITURsNmZseFE3RGRmM011RkM2V2F1Y3ViejMzeUcwVGQrOEpVRDFDMUVkVDNsd3N2bHk5aVg4Y2NrMU56U2JRZGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU3MjY5CWZpbGU6TmltYm9fMC43LjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjcuMgp1Qm1mMHRnS292WUFEQ25jcXdDbGc5engrYVI0UjZGZHNESEhUVHFRbEh0elBVWUpuNXdpNTYxQ01BbHdIVVpwam84SzdIQXdYSXQzVitVeWRqem9Cdz09Cg==",
+      "url": "https://github.com/EmilMoe/binaries/releases/download/nimbo-v0.7.2/Nimbo.AppImage"
     }
   }
 }
